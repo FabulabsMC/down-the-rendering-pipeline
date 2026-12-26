@@ -253,6 +253,14 @@ export default [
                 text: "develop.rendering.dtrp.chapter_two.vertices_indices",
                 link: "/develop/rendering/dtrp/chapter-two/vertices-indices",
               },
+              {
+                text: "develop.rendering.dtrp.chapter_two.buffers_images",
+                link: "/develop/rendering/dtrp/chapter-two/buffers-images",
+              },
+              {
+                text: "develop.rendering.dtrp.chapter_two.rendering_pipelines",
+                link: "/develop/rendering/dtrp/chapter-two/rendering-pipelines",
+              },
             ],
           },
           {

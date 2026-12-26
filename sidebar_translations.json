@@ -67,6 +67,8 @@
   "develop.rendering.dtrp.chapter_one.world": "Rendering in the World",
   "develop.rendering.dtrp.chapter_two": "Thinking with Graphics",
   "develop.rendering.dtrp.chapter_two.gpus": "GPUs and Parallelism",
+  "develop.rendering.dtrp.chapter_two.buffers_images": "Buffers and Images",
+  "develop.rendering.dtrp.chapter_two.rendering_pipelines": "Rendering Pipelines",
   "develop.rendering.dtrp.chapter_two.linear_algebra": "Vectors and Matrices",
   "develop.rendering.dtrp.chapter_two.vertices_indices": "Vertices and Indices",
   "develop.rendering.dtrp.chapter_three": "Down the Pipeline",
